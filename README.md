@@ -85,8 +85,8 @@ Standard trades at Fomo's 0.50% rate. Network fees are not included.
 - A Fomo referral code is a Fomo username. Invite code, promo code and referral code all mean the same box.
 - Fomo's referral discount is 10%, the same for every code. Pages promising 50% or 100% off Fomo fees are not
   describing Fomo's program. What a code can add is cashback from its owner, which is what DEAL does.
-- Fomo covers gas on Solana. On Base, BNB Chain, Monad, Robinhood Chain, Ethereum and Arc you pay network fees on
-  top of Fomo's fee. Select major tokens cost 0.05% a trade.
+- Fomo covers gas on Solana. On Base, BNB Chain, Monad, Robinhood Chain, Ethereum, Arc, Elysium and Ink you pay network
+  fees on top of Fomo's fee. Select major tokens cost 0.05% a trade.
 
 ## Read more about Fomo referral code DEAL
 
