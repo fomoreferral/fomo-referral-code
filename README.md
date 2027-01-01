@@ -17,15 +17,18 @@
 
 ---
 
-**The Fomo app referral code is `DEAL`, verified working (December 2026).** It takes Fomo's trading fee from
+**The Fomo app referral code is `DEAL`, verified working (January 2027).** It takes Fomo's trading fee from
 0.50% to 0.45% on every standard trade, and the DEAL code owner sends back 17.5% of the Fomo fees you pay, in USDC.
 Open [fomo.family/r/deal](https://fomo.family/r/deal) before you create your account.
+
+**Looking for a Fomo invite code?** It is the same code: `DEAL`. Open the invite link above, or type `DEAL` when Fomo asks
+for a code. You can join without one, but then you pay the full 0.50% fee.
 
 ## At a glance
 
 | | |
 |---|---|
-| Referral code | `DEAL` |
+| Referral code / invite code | `DEAL` |
 | Invite link | [fomo.family/r/deal](https://fomo.family/r/deal) |
 | Fee with the code | 0.45% a standard trade (0.50% without) |
 | Fee cashback | 17.5% of your Fomo fees, in USDC, from the DEAL code owner |
@@ -82,11 +85,11 @@ Standard trades at Fomo's 0.50% rate. Network fees are not included.
 
 ## Good to know
 
-- A Fomo referral code is a Fomo username. Invite code, promo code and referral code all mean the same box.
+- A Fomo code is the username of someone already on Fomo. Invite code, promo code and referral code all mean the same box.
 - Fomo's referral discount is 10%, the same for every code. Pages promising 50% or 100% off Fomo fees are not
   describing Fomo's program. What a code can add is cashback from its owner, which is what DEAL does.
-- Fomo covers gas on Solana. On Base, BNB Chain, Monad, Robinhood Chain, Ethereum, Arc, Elysium and Ink you pay network
-  fees on top of Fomo's fee. Select major tokens cost 0.05% a trade.
+- Fomo covers gas on Solana. On Base, BNB Chain, Monad, Robinhood Chain, Ethereum, Arc, Elysium, Ink and X Layer you
+  pay network fees on top of Fomo's fee. Select major tokens cost 0.05% a trade.
 
 ## Read more about Fomo referral code DEAL
 
@@ -103,4 +106,4 @@ Standard trades at Fomo's 0.50% rate. Network fees are not included.
 
 ---
 
-Facts checked against Fomo's help center, December 2026. Run by the DEAL code owner; not affiliated with Fomo.
+Facts checked against Fomo's help center, January 2027. Run by the DEAL code owner; not affiliated with Fomo.
